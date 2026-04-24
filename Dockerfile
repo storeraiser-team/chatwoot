@@ -1,0 +1,1 @@
+FROM ghcr.io/storeraiser/chatwoot:Community
