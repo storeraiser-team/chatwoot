@@ -1,1 +1,1 @@
-FROM ghcr.io/storeraiser/chatwoot:Community
+FROM ghcr.io/storeraiser-team/chatwoot:Community
